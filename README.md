@@ -1,7 +1,5 @@
 # Mark Map
 
-![mark-map project poster](docs/artwork/project-poster.png)
-
 **Track: Professional Agents — Agents for Humans (AWS / Strands)**
 
 A class operations desk. Paper + marks in. Chapter map and two briefs out. Empty cells stay empty. The Strands agent runs the desk by calling tools; Python owns every number.
